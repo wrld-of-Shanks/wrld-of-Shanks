@@ -4,8 +4,6 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-shankar--m--darur07-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shankar-m-darur07/)
 [![Email](https://img.shields.io/badge/Email-shankar04darur%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:shankar04darur@gmail.com)
-![Based in](https://img.shields.io/badge/Based%20in-Ireland-2ea44f)
-
 ---
 
 ## 🧠 About me
