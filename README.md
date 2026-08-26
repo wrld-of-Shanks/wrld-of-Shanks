@@ -64,7 +64,6 @@ Beyond engineering, I've founded and developed **SeatSip**, a complete restauran
 
 ![GitHub Stars](https://img.shields.io/github/stars/wrld-of-Shanks?style=flat&theme=radical)
 ![GitHub Followers](https://img.shields.io/github/followers/wrld-of-Shanks?style=flat&theme=radical)
-![GitHub Repos](https://img.shields.io/github/repos/wrld-of-Shanks?style=flat&theme=radical)
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=wrld-of-Shanks&theme=radical)
 
 ---
