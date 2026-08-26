@@ -46,8 +46,8 @@ Beyond engineering, I've founded and developed **SeatSip**, a complete restauran
 | Project | What it does | Stack |
 |---|---|---|
 | 🍽️ **SeatSip** | Complete restaurant SaaS platform with customer app, restaurant dashboard, CMS, table reservations, food ordering, takeaway, and payment integration | Flutter · Firebase · Node.js · Express.js · MongoDB · REST APIs |
-| 👁️ **Spectre** | AI-powered computer vision project focused on intelligent visual analysis and real-time detection | Python · OpenCV · PyTorch · YOLO · Computer Vision |
-| 🔮 **Specula** | AI application focused on intelligent data analysis and prediction using machine learning and modern AI techniques | Python · TensorFlow/PyTorch · FastAPI · Machine Learning |
+| 👁️ **Spectre** | AI legal assistant leveraging Hybrid RAG, semantic search, and document intelligence to provide accurate legal guidance for Indian law | Python · FastAPI · React · ChromaDB · RAG · MongoDB |
+| 🔮 **Specula** | Unified AI cybersecurity platform combining NIDS, SAST, and DAST with locally trained ML models for intelligent threat detection and vulnerability analysis | Python · Flask · React · Node.js · XGBoost · CodeBERT · CodeT5 · MongoDB |
 
 ---
 
