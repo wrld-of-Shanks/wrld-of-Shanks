@@ -45,10 +45,9 @@ Beyond engineering, I've founded and developed **SeatSip**, a complete restauran
 
 | Project | What it does | Stack |
 |---|---|---|
-| 🍽️ **SeatSip** | End-to-end restaurant SaaS platform with reservations, online ordering, takeaway, customer app, restaurant dashboard, and CMS | Flutter · Firebase · Node.js · Express.js · MongoDB · Razorpay · REST APIs |
-| 🎤 **AI Interview Assistant** | AI-powered interview preparation platform providing intelligent feedback and personalized interview practice | Python · FastAPI · OpenAI APIs · React · PostgreSQL |
-| 🎥 **Face Recognition Attendance System** | Real-time attendance management system using facial recognition and computer vision | Python · OpenCV · Face Recognition · Flask |
-| 🤖 **Multiple AI & ML Projects** | Collection of projects involving LLMs, computer vision, NLP, recommendation systems, and predictive ML | Python · PyTorch · TensorFlow · LangChain · Hugging Face · OpenAI APIs |
+| 🍽️ **SeatSip** | Complete restaurant SaaS platform with customer app, restaurant dashboard, CMS, table reservations, food ordering, takeaway, and payment integration | Flutter · Firebase · Node.js · Express.js · MongoDB · REST APIs |
+| 👁️ **Spectre** | AI-powered computer vision project focused on intelligent visual analysis and real-time detection | Python · OpenCV · PyTorch · YOLO · Computer Vision |
+| 🔮 **Specula** | AI application focused on intelligent data analysis and prediction using machine learning and modern AI techniques | Python · TensorFlow/PyTorch · FastAPI · Machine Learning |
 
 ---
 
