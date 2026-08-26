@@ -69,4 +69,4 @@ Beyond engineering, I've founded and developed **SeatSip**, a complete restauran
 
 ---
 
-**Open to AI/ML Engineer, Applied AI Engineer, and Software Engineer roles in Ireland, Europe, and Remote**
+**Open to AI/ML Engineer, Applied AI Engineer, and Software Engineer roles**
